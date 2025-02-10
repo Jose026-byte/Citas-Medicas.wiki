@@ -12,7 +12,9 @@ Esta aplicación está diseñada para facilitar la gestión de citas en consulto
 ---
 
 ## **Proyecto**
-![Diagrama de flujo de la entrega anterior](https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:80831280-8f09-4428-a958-d71dd69edd71)
+![Diagrama de fl
+[Diagrama de flujo.pdf](https://github.com/user-attachments/files/18739803/Diagrama.de.flujo.pdf)
+ujo de la entrega anterior](https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:80831280-8f09-4428-a958-d71dd69edd71)
 ### **Diagrama de Flujo del Proyecto:**
 El flujo del programa sigue los siguientes pasos principales:
 
